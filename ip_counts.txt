@@ -1,0 +1,2 @@
+IP Extraction Report
+No IP addresses found in the file.
